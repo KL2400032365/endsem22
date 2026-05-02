@@ -1,0 +1,25 @@
+# Maven
+/target
+**/target
+!.mvn/wrapper/maven-wrapper.jar
+
+# IDE
+*.iml
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# JDK and runtime
+/oracleJdk-26/
+
+# Logs
+*.log
+
+# Spring Boot
+spring-boot-app
+
+# Others
+*.class
